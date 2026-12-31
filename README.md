@@ -28,6 +28,10 @@ cd CSM-linux
 ./install.sh
 ```
 
+## App Showcase
+<img width="1920" height="1080" alt="appshowcasecom1 2 0" src="https://github.com/user-attachments/assets/04fd42a7-d117-4101-9c7b-4c8c9f7cd1c6" />
+
+
 ## Data location
 Settings, servers and backups are stored in `Documents/Kazonix/CSM`.
 
